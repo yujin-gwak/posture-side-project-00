@@ -1,0 +1,105 @@
+{
+  "description": "MediaPipe Pose 17개 포인트 정의",
+  "pose_landmarks": [
+    {
+      "id": 0,
+      "name": "nose",
+      "description": "코 끝"
+    },
+    {
+      "id": 1,
+      "name": "left_eye_inner",
+      "description": "왼쪽 눈 안쪽"
+    },
+    {
+      "id": 2,
+      "name": "left_eye",
+      "description": "왼쪽 눈"
+    },
+    {
+      "id": 3,
+      "name": "left_eye_outer",
+      "description": "왼쪽 눈 바깥쪽"
+    },
+    {
+      "id": 4,
+      "name": "right_eye_inner",
+      "description": "오른쪽 눈 안쪽"
+    },
+    {
+      "id": 5,
+      "name": "right_eye",
+      "description": "오른쪽 눈"
+    },
+    {
+      "id": 6,
+      "name": "right_eye_outer",
+      "description": "오른쪽 눈 바깥쪽"
+    },
+    {
+      "id": 7,
+      "name": "left_ear",
+      "description": "왼쪽 귀"
+    },
+    {
+      "id": 8,
+      "name": "right_ear",
+      "description": "오른쪽 귀"
+    },
+    {
+      "id": 9,
+      "name": "mouth_left",
+      "description": "입 왼쪽"
+    },
+    {
+      "id": 10,
+      "name": "mouth_right",
+      "description": "입 오른쪽"
+    },
+    {
+      "id": 11,
+      "name": "left_shoulder",
+      "description": "왼쪽 어깨"
+    },
+    {
+      "id": 12,
+      "name": "right_shoulder",
+      "description": "오른쪽 어깨"
+    },
+    {
+      "id": 13,
+      "name": "left_elbow",
+      "description": "왼쪽 팔꿈치"
+    },
+    {
+      "id": 14,
+      "name": "right_elbow",
+      "description": "오른쪽 팔꿈치"
+    },
+    {
+      "id": 15,
+      "name": "left_wrist",
+      "description": "왼쪽 손목"
+    },
+    {
+      "id": 16,
+      "name": "right_wrist",
+      "description": "오른쪽 손목"
+    }
+  ],
+  "data_format": {
+    "pose_id": "string (UUID)",
+    "user_id": "string",
+    "landmarks": [
+      {
+        "id": "number (0-16)",
+        "x": "float (0.0-1.0, 정규화된 좌표)",
+        "y": "float (0.0-1.0, 정규화된 좌표)",
+        "z": "float (깊이)",
+        "visibility": "float (0.0-1.0, 감지 신뢰도)"
+      }
+    ],
+    "timestamp": "ISO 8601",
+    "confidence": "float (전체 포즈 감지 신뢰도)"
+  }
+}
